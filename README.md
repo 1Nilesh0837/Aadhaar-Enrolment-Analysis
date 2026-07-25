@@ -1,7 +1,5 @@
 # Aadhaar Enrolment Analysis Dashboard
 
-![Aadhaar Analysis Dashboard](screenshot.png)
-
 ## Overview
 This project provides a comprehensive analysis of Aadhaar enrolment data. It explores demographic patterns, state-wise distributions, and identifies monthly trends using data science techniques. The goal is to gain insights into the growth of Aadhaar enrolments across different age groups and regions in India.
 
